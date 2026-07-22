@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="7ups & Atoms - Oppenheimer themed convenience store in Armadale, WA. Cold War vibes, atomic snacks, and apocalyptic fun.">
+    <title>7ups & Atoms | Oppenheimer Themed Convenience Store - Armadale WA</title>
+    
+    <!-- ===================== BOOTSTRAP 5.0 CDN ===================== -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- ===================== GOOGLE FONTS - ORBITRON (Headlines) ===================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- ===================== FONT AWESOME ICONS ===================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- ===================== CUSTOM STYLES.CSS ===================== -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- ===================== ROOT & UNIVERSAL STYLES ===================== -->
+    <style>
+        :root {
+            /* ---- Brand Colors (Custom Names) ---- */
+            --uranium-green: #00FF41;
+            --fallout-gold: #FFD700;
+            --midnight-black: #0a0a0a;
+            --storm-gray: #2d2d2d;
+            --reactor-red: #FF4444;
+            --warning-yellow: #FFF000;
+            --concrete-light: #EBEBEB;
+            --geiger-purple: #7B2CBF;
+            --blast-orange: #FF6B35;
+            --cold-war-blue: #1E3A8A;
+            --decontam-white: #F5F5F5;
+            --hazard-cream: #FFF8DC;
+        }
+        
+        * {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Orbitron', monospace;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        body {
+            background-color: var(--midnight-black);
+            color: var(--concrete-light);
+            overflow-x: hidden;
+        }
+        
+        a {
+            color: var(--uranium-green);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        a:hover {
+            color: var(--fallout-gold);
+            text-shadow: 0 0 10px var(--uranium-green);
+        }
+        
+        /* ---- Accessibility: Focus States ---- */
+        a:focus, button:focus, input:focus {
+            outline: 3px solid var(--uranium-green);
+            outline-offset: 2px;
+        }
+        
+        /* ---- Skip to Main Content (Accessibility) ---- */
+        .skip-to-main {
+            position: absolute;
+            left: -9999px;
+            z-index: 999;
+        }
+        
+        .skip-to-main:focus {
+            left: 6px;
+            top: 6px;
+            background-color: var(--uranium-green);
+            color: var(--midnight-black);
+            padding: 8px 16px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ===================== SKIP TO MAIN CONTENT (A11Y) ===================== -->
+    <a href="#main-content" class="skip-to-main">Skip to main content</a>
+    
+    <!-- ======================== 01-NAVBAR SECTION ======================== -->
+    <!-- 01A Component: Bootstrap Navbar with Custom Styling -->
+    <!-- 01B Assets: Font Awesome Icons (fa-radiation-alt, fa-bomb) -->
+    <!-- style.css: .navbar-custom (Lines 5-25), .navbar-brand-text (Lines 27-35) -->
+    <!-- ===================================================================== -->
+    
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top" role="navigation" aria-label="Main navigation">
+        <div class="container-fluid px-4">
+            <!-- Brand with Atomic Icon -->
+            <a class="navbar-brand navbar-brand-text" href="#" aria-label="7ups and Atoms home">
+                <i class="fas fa-radiation-alt"></i> 7ups & Atoms
+            </a>
+            
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mission-briefing">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#radiation-rations">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reactor-ready">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ground-zero">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- ======================== 02-HERO SECTION ======================== -->
+    <!-- 02A Component: Bootstrap Jumbotron (Custom Hero Layout) -->
+    <!-- 02B Assets: Gradient background, animated text -->
+    <!-- style.css: .hero-section (Lines 37-65), .hero-text (Lines 67-85) -->
+    <!-- ================================================================== -->
+    
+    <section class="hero-section" id="hero" aria-label="Welcome section">
+        <div class="container-fluid h-100 d-flex align-items-center justify-content-center position-relative overflow-hidden">
+            <!-- Animated Background Elements -->
+            <div class="hero-bg-elements">
+                <div class="atom atom-1"></div>
+                <div class="atom atom-2"></div>
+                <div class="atom atom-3"></div>
+            </div>
+            
+            <!-- Hero Content -->
+            <div class="text-center hero-text position-relative z-3">
+                <h1 class="display-2 mb-4">
+                    <i class="fas fa-bomb" style="color: var(--blast-orange);"></i><br>
+                    7ups & Atoms
+                </h1>
+                <p class="lead mb-4" style="color: var(--uranium-green); font-size: 1.5rem;">
+                    "Now That's a Blast of Flavor"
+                </p>
+                <p class="subtitle mb-5" style="color: var(--fallout-gold);">
+                    The Only Convenience Store Built on the Principles of Mutual Assured Refreshment™
+                </p>
+                <button class="btn btn-lg btn-custom-primary" data-bs-toggle="modal" data-bs-target="#missionModal" aria-label="Open mission briefing">
+                    <i class="fas fa-folder-secret"></i> Mission Briefing
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================== 03-MISSION BRIEFING MODAL ======================== -->
+    <!-- 03A Component: Bootstrap Modal (Secret Briefing) -->
+    <!-- 03B Assets: Font Awesome icons, classified document aesthetic -->
+    <!-- style.css: .modal-custom (Lines 120-140) -->
+    <!-- ========================================================================== -->
+    
+    <div class="modal fade" id="missionModal" tabindex="-1" aria-labelledby="missionModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content modal-custom">
+                <div class="modal-header border-bottom" style="border-color: var(--uranium-green);">
+                    <h5 class="modal-title" id="missionModalLabel">
+                        <i class="fas fa-stamp"></i> CLASSIFIED BRIEFING
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>OPERATION: CONVENIENCE STORE PARADOX</strong></p>
+                    <p>In 2026, a visionary doomsday enthusiast won $300 million in the lottery. Rather than build a bunker, they chose to weaponize a 7-Eleven in Armadale, WA with the finest snacks, fuel, and cold war aesthetic known to humanity.</p>
+                    <p><em>"The atom bomb is the ultimate convenience." - Dr. J. Robert Oppenheimer (probably)</em></p>
+                    <p><strong>Your Mission:</strong> Survive the day with maximum flavor and minimum radiation burns. 🥤☢️</p>
+                </div>
+                <div class="modal-footer border-top" style="border-color: var(--uranium-green);">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Dismiss</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- ======================== 04-ABOUT SECTION ======================== -->
+    <!-- 04A Component: Bootstrap Alerts with Custom Colors -->
+    <!-- 04B Assets: Radiation icon, warning badges -->
+    <!-- style.css: .about-section (Lines 142-160), .alert-custom (Lines 162-175) -->
+    <!-- ====================================================================== -->
+    
+    <section id="mission-briefing" class="about-section py-5" aria-labelledby="about-heading">
+        <div class="container">
+            <h2 id="about-heading" class="text-center mb-5">
+                <i class="fas fa-radiation-alt"></i> About the Facility
+            </h2>
+            
+            <div class="row g-4 mb-4">
+                <div class="col-md-4">
+                    <div class="alert alert-custom alert-uranium" role="alert">
+                        <h5><i class="fas fa-clock"></i> Est. 2026</h5>
+                        <p>Born from lottery dreams and apocalyptic nightmares.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="alert alert-custom alert-fallout" role="alert">
+                        <h5><i class="fas fa-map-pin"></i> Armadale, WA</h5>
+                        <p>Ground Zero for Flavor Excellence.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="alert alert-custom alert-reactor" role="alert">
+                        <h5><i class="fas fa-heart"></i> 24/7 Operations</h5>
+                        <p>Nuclear energy never sleeps. Neither do we.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Main Description with Badge -->
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <p class="lead text-center mb-4">
+                        Welcome to 7ups & Atoms, where convenience meets the Cold War aesthetic. We've taken your favorite 7-Eleven essentials and wrapped them in atomic-age humor, retro-futuristic design, and enough puns to make Dr. Oppenheimer smile.
+                    </p>
+                    <div class="text-center">
+                        <span class="badge badge-custom bg-success px-3 py-2 me-2">
+                            <i class="fas fa-check-circle"></i> Government Approved
+                        </span>
+                        <span class="badge badge-custom bg-warning text-dark px-3 py-2">
+                            <i class="fas fa-triangle-exclamation"></i> Classified Fun
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================== 05-PRODUCTS CAROUSEL ======================== -->
+    <!-- 05A Component: Bootstrap Carousel with Custom Controls -->
+    <!-- 05B Assets: Product images (placeholder), Font Awesome icons -->
+    <!-- style.css: .carousel-custom (Lines 177-200), .carousel-item-custom (Lines 202-220) -->
+    <!-- ======================================================================= -->
+    
+    <section id="radiation-rations" class="py-5" style="background: linear-gradient(135deg, var(--storm-gray) 0%, var(--midnight-black) 100%);" aria-labelledby="products-heading">
+        <div class="container">
+            <h2 id="products-heading" class="text-center mb-5">
+                <i class="fas fa-shopping-cart"></i> Radiation Rations
+            </h2>
+            
+            <div id="productsCarousel" class="carousel slide carousel-custom" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- Carousel Item 1: Fission Fuel -->
+                    <div class="carousel-item active carousel-item-custom" data-bs-interval="5000">
+                        <div class="row align-items-center">
+                            <div class="col-md-6 text-center">
+                                <i class="fas fa-gas-pump display-1" style="color: var(--blast-orange);"></i>
+                            </div>
+                            <div class="col-md-6">
+                                <h3>Fission Fuel</h3>
+                                <p class="lead">Premium unleaded with a nuclear twist. Our fuel is enriched to 95 octane—just like uranium-235, but safer for your engine.</p>
+                                <p><strong>Price:</strong> $2.19 per liter</p>
+                                <span class="badge bg-danger">Explosive Savings</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Item 2: Isotope Quenchers -->
+                    <div class="carousel-item carousel-item-custom" data-bs-interval="5000">
+                        <div class="row align-items-center">
+                            <div class="col-md-6 text-center">
+                                <i class="fas fa-glass-water display-1" style="color: var(--uranium-green);"></i>
+                            </div>
+                            <div class="col-md-6">
+                                <h3>Isotope Quenchers</h3>
+                                <p class="lead">Cold beverages that glow with refreshment. Energy drinks, sodas, and water—all radioactively delicious.</p>
+                                <p><strong>From:</strong> $3.50</p>
+                                <span class="badge bg-info">Half-Life: Forever Fresh</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Item 3: Radiation Rations (Snacks) -->
+                    <div class="carousel-item carousel-item-custom" data-bs-interval="5000">
+                        <div class="row align-items-center">
+                            <div class="col-md-6 text-center">
+                                <i class="fas fa-cookie display-1" style="color: var(--fallout-gold);"></i>
+                            </div>
+                            <div class="col-md-6">
+                                <h3>Radiation Rations</h3>
+                                <p class="lead">Snacks that have undergone rigorous testing. Chips, candy, nuts—all approved by our in-house bomb defusal team.</p>
+                                <p><strong>From:</strong> $1.99</p>
+                                <span class="badge bg-warning text-dark">Mutant-Approved Flavor</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Item 4: Reactor Ready Hot Food -->
+                    <div class="carousel-item carousel-item-custom" data-bs-interval="5000">
+                        <div class="row align-items-center">
+                            <div class="col-md-6 text-center">
+                                <i class="fas fa-fire display-1" style="color: var(--reactor-red);"></i>
+                            </div>
+                            <div class="col-md-6">
+                                <h3>Reactor Ready Meals</h3>
+                                <p class="lead">Fresh hot food that's anything but cold. Hot dogs, pizza slices, and pre-packaged apocalypse survival meals.</p>
+                                <p><strong>From:</strong> $4.99</p>
+                                <span class="badge bg-danger">Critically Hot</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Item 5: Fallout Gear -->
+                    <div class="carousel-item carousel-item-custom" data-bs-interval="5000">
+                        <div class="row align-items-center">
+                            <div class="col-md-6 text-center">
+                                <i class="fas fa-shirt display-1" style="color: var(--geiger-purple);"></i>
+                            </div>
+                            <div class="col-md-6">
+                                <h3>Fallout Gear</h3>
+                                <p class="lead">Merch that makes you look like a declassified agent. T-shirts, hats, and limited-edition Geiger counter keychains.</p>
+                                <p><strong>From:</strong> $12.99</p>
+                                <span class="badge bg-secondary">Collector's Items</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carousel Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#productsCarousel" data-bs-slide="prev" aria-label="Previous slide">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#productsCarousel" data-bs-slide="next" aria-label="Next slide">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================== 06-SERVICES SECTION ======================== -->
+    <!-- 06A Component: Bootstrap Cards in Grid Layout -->
+    <!-- 06B Assets: Font Awesome icons, custom card styling -->
+    <!-- style.css: .card-custom (Lines 222-245), .service-icon (Lines 247-260) -->
+    <!-- ====================================================================== -->
+    
+    <section id="reactor-ready" class="py-5" aria-labelledby="services-heading">
+        <div class="container">
+            <h2 id="services-heading" class="text-center mb-5">
+                <i class="fas fa-cogs"></i> Reactor Services
+            </h2>
+            
+            <div class="row g-4">
+                <!-- Service Card 1: Fission Fuel Station -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-custom h-100">
+                        <div class="card-body text-center">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-pump-soap display-4"></i>
+                            </div>
+                            <h5 class="card-title">Fission Fuel Station</h5>
+                            <p class="card-text">Premium unleaded, diesel, and E10 fuels. Air pump available. Radiation detection included.</p>
+                            <span class="badge bg-success">24/7</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 2: Explosive ATM -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-custom h-100">
+                        <div class="card-body text-center">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-money-bill-wave display-4"></i>
+                            </div>
+                            <h5 class="card-title">Explosive ATM</h5>
+                            <p class="card-text">Fast cash withdrawals. Zero interest on your financial meltdown. Commission: 3.5%</p>
+                            <span class="badge bg-info">Always Open</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 3: Lottery HQ -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-custom h-100">
+                        <div class="card-body text-center">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-ticket display-4"></i>
+                            </div>
+                            <h5 class="card-title">Lottery HQ</h5>
+                            <p class="card-text">Own the place dream—try your luck here! We're proof lottery dreams come true.</p>
+                            <span class="badge bg-warning text-dark">Daily Draws</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 4: Agent Supplies -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-custom h-100">
+                        <div class="card-body text-center">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-shield display-4"></i>
+                            </div>
+                            <h5 class="card-title">Secret Agent Supplies</h5>
+                            <p class="card-text">Spy gear, encrypted snacks, and untraceable beverages. License required (not really).</p>
+                            <span class="badge bg-secondary">Classified</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 5: Decontamination Facilities -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-custom h-100">
+                        <div class="card-body text-center">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-shower display-4"></i>
+                            </div>
+                            <h5 class="card-title">Decontamination Facilities</h5>
+                            <p class="card-text">Clean bathrooms. Soap. Paper towels. For when you need to wash off the fallout.</p>
+                            <span class="badge bg-danger">Code Red Clean</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service Card 6: WiFi Nuclear Hotspot -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-custom h-100">
+                        <div class="card-body text-center">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-wifi display-4"></i>
+                            </div>
+                            <h5 class="card-title">WiFi Nuclear Hotspot</h5>
+                            <p class="card-text">Fast, free WiFi. Password: "OPPENHEIMERWASRIGHT" (case sensitive). Connection: Explosive.</p>
+                            <span class="badge bg-info">Free</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================== 07-ACCORDION FAQ SECTION ======================== -->
+    <!-- 07A Component: Bootstrap Accordion for FAQs -->
+    <!-- 07B Assets: Font Awesome question icon -->
+    <!-- style.css: .accordion-custom (Lines 262-280) -->
+    <!-- ========================================================================== -->
+    
+    <section class="py-5" style="background: linear-gradient(135deg, var(--storm-gray) 0%, var(--midnight-black) 100%);" aria-labelledby="faq-heading">
+        <div class="container">
+            <h2 id="faq-heading" class="text-center mb-5">
+                <i class="fas fa-question-circle"></i> Frequently Asked Questions
+            </h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion accordion-custom" id="faqAccordion">
+                        <!-- FAQ Item 1 -->
+                        <div class="accordion-item accordion-item-custom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button accordion-button-custom" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                    Is the radiation real?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely not. Our "radiation" is purely thematic. All products have been government-tested and are 100% safe for consumption. The owner, however, is certified insane.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ Item 2 -->
+                        <div class="accordion-item accordion-item-custom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                    Can I buy lottery tickets?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! Why not? The owner won $300 million here, so statistically, you have a 50% chance. (Spoiler: you don't.)
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ Item 3 -->
+                        <div class="accordion-item accordion-item-custom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                    Do you have a Geiger counter?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We have a decorative one at the counter. It's connected to a speaker that plays clicking sounds. It's very accurate. (Not accurate.)
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ Item 4 -->
+                        <div class="accordion-item accordion-item-custom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                                    What's your return policy?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We accept returns within 7 days if unopened. If your purchase has caused a meltdown, we'll refund with a smile and a "better luck next time" sticker.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ Item 5 -->
+                        <div class="accordion-item accordion-item-custom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                                    Is this a real place?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    In our hearts, yes. In reality... we're a fun fiction concept. But the Armadale 7-Eleven is real, and if you show up asking for atomic snacks, the staff might play along.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================== 08-CONTACT & HOURS SECTION ======================== -->
+    <!-- 08A Component: Bootstrap Form & Contact Cards -->
+    <!-- 08B Assets: Font Awesome icons (map, phone, envelope) -->
+    <!-- style.css: .contact-section (Lines 282-305), .form-custom (Lines 307-330) -->
+    <!-- ========================================================================== -->
+    
+    <section id="ground-zero" class="py-5" aria-labelledby="contact-heading">
+        <div class="container">
+            <h2 id="contact-heading" class="text-center mb-5">
+                <i class="fas fa-satellite"></i> Ground Zero Contact
+            </h2>
+            
+            <div class="row g-4 mb-5">
+                <!-- Contact Card 1: Location -->
+                <div class="col-md-4">
+                    <div class="card card-custom text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-map-pin display-4 mb-3" style="color: var(--blast-orange);"></i>
+                            <h5 class="card-title">Location</h5>
+                            <p class="card-text">
+                                7-Eleven Armadale<br>
+                                <strong>Nuclear Blast Radius: 5km</strong>
+                            </p>
+                            <a href="https://www.google.com/maps/search/7-Eleven+Armadale+WA" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-custom-primary">
+                                <i class="fas fa-directions"></i> Get Directions
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Card 2: Hours -->
+                <div class="col-md-4">
+                    <div class="card card-custom text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-clock display-4 mb-3" style="color: var(--uranium-green);"></i>
+                            <h5 class="card-title">Hours</h5>
+                            <p class="card-text">
+                                <strong>24 Hours, 7 Days</strong><br>
+                                Even during apocalypses.
+                            </p>
+                            <small class="text-muted">Closed only for Critical Meltdown Maintenance</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Card 3: Communication -->
+                <div class="col-md-4">
+                    <div class="card card-custom text-center h-100">
+                        <div class="card-body">
+                            <i class="fas fa-phone display-4 mb-3" style="color: var(--fallout-gold);"></i>
+                            <h5 class="card-title">Contact Info</h5>
+                            <p class="card-text">
+                                <strong>Phone:</strong> (08) 9409 XXXX<br>
+                                <strong>Email:</strong> Info@7upsandatoms.wA
+                            </p>
+                            <small class="text-muted">Classified lines only</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Contact Form (Simplified) -->
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <h3 class="text-center mb-4">Send a Classified Message</h3>
+                    <form class="form-custom" method="POST" action="#" aria-label="Contact form">
+                        <div class="mb-3">
+                            <label for="contactName" class="form-label">Agent Name</label>
+                            <input type="text" class="form-control form-control-custom" id="contactName" name="name" required aria-required="true">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">Secure Email</label>
+                            <input type="email" class="form-control form-control-custom" id="contactEmail" name="email" required aria-required="true">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contactMessage" class="form-label">Encrypted Message</label>
+                            <textarea class="form-control form-control-custom" id="contactMessage" name="message" rows="5" required aria-required="true"></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-lg btn-custom-primary" aria-label="Send message">
+                                <i class="fas fa-paper-plane"></i> Transmit Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================== 09-FOOTER SECTION ======================== -->
+    <!-- 09A Component: Bootstrap Footer with Custom Styling -->
+    <!-- 09B Assets: Font Awesome social icons -->
+    <!-- style.css: .footer-custom (Lines 332-360) -->
+    <!-- ============================================================== -->
+    
+    <footer class="footer-custom py-5 mt-5" role="contentinfo" aria-label="Site footer">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <!-- Footer Col 1: About -->
+                <div class="col-md-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-radiation-alt"></i> 7ups & Atoms
+                    </h5>
+                    <p class="small">Oppenheimer-themed convenience at its finest. Built with uranium-enriched vibes and a pinch of apocalyptic humor.</p>
+                </div>
+                
+                <!-- Footer Col 2: Quick Links -->
+                <div class="col-md-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#mission-briefing">About</a></li>
+                        <li><a href="#radiation-rations">Products</a></li>
+                        <li><a href="#reactor-ready">Services</a></li>
+                        <li><a href="#ground-zero">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Col 3: Socials (Placeholder) -->
+                <div class="col-md-4">
+                    <h5 class="mb-3">Stay Classified</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="#" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="#" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr style="border-color: var(--uranium-green); opacity: 0.3;">
+            
+            <!-- Footer Bottom -->
+            <div class="row">
+                <div class="col-md-6 text-start small">
+                    <p>&copy; 2026 7ups & Atoms. All rights reserved. No actual radiation involved.</p>
+                </div>
+                <div class="col-md-6 text-end small">
+                    <p>Armadale, WA | Oppenheimer Approved™</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ======================== BOOTSTRAP 5.0 JS ======================== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- ======================== CUSTOM JAVASCRIPT ======================== -->
+    <script>
+        // Simple scroll-to-section smoothing
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const target = document.querySelector(targetId);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+        
+        // Accessibility: Announce page changes to screen readers
+        const observer = new MutationObserver(() => {
+            const announcement = document.createElement('div');
+            announcement.setAttribute('role', 'status');
+            announcement.setAttribute('aria-live', 'polite');
+            announcement.setAttribute('aria-atomic', 'true');
+            announcement.classList.add('visually-hidden');
+            document.body.appendChild(announcement);
+        });
+    </script>
+</body>
+</html>
