@@ -1,0 +1,49 @@
+/* ============================================
+   styles.css — your custom styles
+   Loaded AFTER Bootstrap, so anything you write
+   here overrides the framework defaults.
+   CSS reference: https://developer.mozilla.org/en-US/docs/Web/CSS
+   ============================================ */
+
+/* ---- Google Fonts ----
+   1. Browse & preview at https://fonts.google.com
+   2. Pick a font, copy its @import line, paste it at the very top of this file.
+   Example (remove the comment markers to use it):
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&family=Open+Sans&display=swap');
+*/
+
+/* ---- Brand colours ----
+   Change these three values and reuse them everywhere with var(--primary-color).
+   Colour picker:     https://htmlcolorcodes.com
+   Contrast checker:  https://webaim.org/resources/contrastchecker/ */
+:root {
+  --primary-color: #0d6efd;   /* main brand colour — buttons, headings, accents */
+  --secondary-color: #f1f3f5; /* lighter shade — backgrounds, borders */
+  --accent-color: #ffc107;    /* highlights — CTAs, alerts */
+}
+
+/* The hero banner uses your brand colours */
+.hero {
+  background-color: var(--secondary-color);
+}
+
+.hero h1 {
+  color: var(--primary-color);
+}
+
+/* ---- More examples (remove comment markers to try them) ----
+
+body {
+  font-family: 'Open Sans', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Raleway', sans-serif;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+*/
